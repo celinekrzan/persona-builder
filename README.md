@@ -1,13 +1,54 @@
 # Persona Builder
 
-Give it your company context and it builds a full target customer persona across 6 dimensions: who they are, what they struggle with, what they want, how to message them, where to reach them, and what objections they have.
+A [Claude Code](https://claude.com/claude-code) skill that builds a complete target customer persona from your business context.
 
-Auto-reads your ABOUT ME files if they exist — so outputs are grounded in your actual business. If you don't have those files set up, it will ask you for context instead.
+Give it your company context and it outputs a full persona across 6 dimensions:
 
-## How to install
+1. **Who they are** — demographics, job title, life stage
+2. **What they struggle with** — the real pain, not the surface complaint
+3. **What they want** — the outcome they're actually buying
+4. **How to message them** — tone, language, what to lead with
+5. **Where to reach them** — channels, platforms, moments
+6. **What objections they have** — and how to handle each one
 
-Download `persona-builder.skill` and open it in Claude (Cowork or Claude Code).
+Auto-reads your ABOUT ME files if they exist, so the output is grounded in your actual business. If those files aren't set up, it asks you for context instead — which makes it useful for anyone.
 
-## What's included
+## Why this exists
 
-- **persona-builder.skill** — builds a complete target customer persona from your business context
+Most persona exercises produce generic output that could apply to any business. This skill forces specificity by anchoring every dimension to your real context — your product, your language, your positioning.
+
+## Requirements
+
+- [Claude Code](https://claude.com/claude-code) or Claude Cowork
+
+## Install
+
+Download `persona-builder.skill` and open it in Claude Code or Claude Cowork.
+
+Or clone this repo:
+
+```bash
+git clone https://github.com/celinekrzan/persona-builder.git
+```
+
+Then open `persona-builder.skill` in Claude.
+
+## Usage
+
+In Claude Code:
+
+```
+/persona-builder
+```
+
+The skill will:
+
+1. Check for your ABOUT ME files (or ask for your context if they don't exist)
+2. Ask who you're trying to reach — or build the persona from scratch if you're not sure
+3. Output all 6 dimensions in a format you can copy straight into a deck, doc, or brief
+
+## Optional: ABOUT ME files
+
+If you drop files named `ABOUT ME` or similar into your Claude project folder, the skill reads them automatically and uses your actual business context — no copy-pasting required.
+
+Built by [Celine Krzan](https://github.com/celinekrzan).
